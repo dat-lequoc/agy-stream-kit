@@ -1,0 +1,17 @@
+{
+  "name": "agy-stream-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript starter kit for Google Antigravity CLI (agy) stream-json integrations",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "test": "node --test test/kit.test.ts",
+    "doctor": "node ../scripts/agy-doctor.mjs"
+  }
+}

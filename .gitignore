@@ -1,0 +1,21 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local env / secrets / traces
+.env
+.env.*
+*.ndjson
+*.log
+.DS_Store

@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  typescript:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run TypeScript tests
+        run: node --test ts/test/kit.test.ts
+      - name: Check doctor CLI help
+        run: node scripts/agy-doctor.mjs --help
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Python tests
+        env:
+          PYTHONPATH: py/src
+        run: python3 -W error -m unittest discover -s py/tests -v
+      - name: Check doctor CLI help
+        env:
+          PYTHONPATH: py/src
+        run: python3 -m agy_stream_kit.doctor --help
