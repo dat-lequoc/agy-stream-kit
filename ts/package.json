@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Zero-dependency TypeScript starter kit for Google Antigravity CLI (agy) stream-json integrations",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "exports": {
     ".": "./src/index.ts"
   },

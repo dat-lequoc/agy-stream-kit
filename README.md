@@ -166,4 +166,4 @@ PYTHONPATH=py/src python3 -m unittest discover -s py/tests -v
 
 ## License
 
-[MIT](./LICENSE)
+[MITNC-1.0](LICENSE)

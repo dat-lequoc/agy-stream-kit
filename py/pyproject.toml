@@ -1,13 +1,14 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "agy-stream-kit"
 version = "0.1.0"
 description = "Zero-dependency Python starter kit for Google Antigravity CLI (agy) stream-json integrations"
-readme = "../README.md"
-license = { text = "MIT" }
+readme = { text = "See the [agy-stream-kit README](https://github.com/dat-lequoc/agy-stream-kit#readme) for usage and examples.", content-type = "text/markdown" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = []
 
